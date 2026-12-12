@@ -280,4 +280,4 @@ All are conceptually the same idea: *one state change → many subscribers notif
 ---
 
 > 📌 Previous: [Strategy Pattern](strategy-pattern.md)  
-> 📌 Back to Roadmap: [LLD Roadmap](../LLD-ROADMAP.md)
+> 📌 Back to Roadmap: [LLD Roadmap](../README.md)

@@ -34,7 +34,7 @@
 | 2.5 | [D] Dependency Inversion Principle (DIP) | ✅ |
 | 2.6 | SOLID applied together — Notification System | ✅ |
 
-📁 Notes: [`docs/solid-principles.md`](docs/solid-principles.md)
+📁 Notes: [`notes/solid-principles.md`](notes/solid-principles.md)
 
 ---
 
@@ -75,8 +75,8 @@
 | 5.7 | Iterator Pattern | ⬜ |
 
 📁 Notes:  
-[`docs/strategy-pattern.md`](docs/strategy-pattern.md)  
-[`docs/observer-pattern.md`](docs/observer-pattern.md)
+[`notes/strategy-pattern.md`](notes/strategy-pattern.md)  
+[`notes/observer-pattern.md`](notes/observer-pattern.md)
 
 ---
 
@@ -148,24 +148,16 @@
 
 ---
 
-## 📁 Repository Structure
+## 📁 Folder Structure
 
 ```
-LLD-Learning/
-│
-├── README.md                  ← This roadmap
-│
-├── docs/
-│   ├── solid-principles.md    ← SOLID (all 5 principles)
-│   ├── strategy-pattern.md    ← Strategy Design Pattern
-│   └── observer-pattern.md    ← Observer Design Pattern
-│
-├── phase-1-oops/
-├── phase-2-solid/
-├── phase-3-creational/
-├── phase-4-structural/
-├── phase-5-behavioural/
-└── phase-6-8-problems/
+02-design-patterns/
+├── README.md              ← This roadmap
+├── patterns-overview.md   ← What each pattern solves
+├── notes/                 ← SOLID, Strategy, Observer
+├── creational/            ← Singleton, Factory, Abstract Factory, Builder
+├── parking-lot/           ← SOLID Maven project
+└── payx/                  ← Banking system using many patterns
 ```
 
 ---

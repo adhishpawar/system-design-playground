@@ -1,106 +1,40 @@
-### Design-Patterns-In-JAVA
-1) Creational Patterns — how objects are created
-	
-| Pattern          | Real-life Meaning                  | Real Backend Example                         |
-| ---------------- | ---------------------------------- | -------------------------------------------- |
-| Singleton        | Only 1 instance exists             | DB connection manager, config loader         |
-| Factory          | Decide object creation at runtime  | PaymentGatewayFactory → UPI, Card, Wallet    |
-| Abstract Factory | Factory of factories               | UI Theme factory (Mobile, Web), DAO Factory  |
-| Builder          | Build complex objects step-by-step | Building Response DTOs, Query Builders       |
-| Prototype        | Copy existing object               | Cloning objects, deep copy of request states |
-2) Structural Patterns — how classes are composed
+# System Design Playground (Java + AI)
 
-|Pattern|Real-life Meaning|Real Backend Example|
+A place to learn system design and get good at **explaining and defending design decisions**.
+
+| Folder | What you do there | Code? |
 |---|---|---|
-|Adapter|Convert one interface to another|Convert external API format to internal DTO|
-|Decorator|Add features dynamically|Adding logging, auditing, compression to services|
-|Facade|Simple interface to complex system|Service layer over 10 subsystems|
-|Proxy|A placeholder object that controls access|Authentication & Authorization proxy|
-|Composite|Tree / hierarchy structures|Menus, Departments, File structure|
-|Flyweight|Memory optimization for repeated objects|Caching objects, shared constants|
-|Bridge|Decouple abstraction from implementation|Notification service: SMS / Email / Push|
-3) Behavioral Patterns — how objects communicate
+| [01-java](01-java/) | Concurrency, JVM, Spring internals | Yes |
+| [02-design-patterns](02-design-patterns/) | SOLID, design patterns, LLD problems, PayX | Yes |
+| [03-system-design](03-system-design/) | Learn concepts: databases, APIs, caching, messaging, resilience | No, notes |
+| [04-ai-system-design](04-ai-system-design/) | RAG, agents, LLM gateway, evaluation | Optional |
+| [05-design-practice](05-design-practice/) | Design real problems on paper and weigh trade-offs | No |
 
-| Pattern                 | Real-life Meaning                  | Real Backend Example                     |
-| ----------------------- | ---------------------------------- | ---------------------------------------- |
-| Strategy                | Change algorithm dynamically       | Payment validation strategies, sorting   |
-| Observer                | Notify listeners on changes        | Event-driven notifications, stock alerts |
-| Command                 | Encapsulate request as object      | Queued tasks, Kafka commands             |
-| State                   | Behavior changes with state        | Order status: CREATED → PACKED → SHIPPED |
-| Chain of Responsibility | Process pipeline                   | Middleware pipeline, HTTP filter chain   |
-| Template                | Skeleton with extension points     | Base service with customizable steps     |
-| Iterator                | Controlled traversal of collection | Custom collections, pagination           |
-| Mediator                | Central communication hub          | Chat system, messaging router            |
+## How one topic flows
 
-## MUST KNOW 
+1. **Learn** it in `03` or `04`: a short note. *What is it, and why does it matter?*
+2. **Apply** it in `05`: a design with a diagram and trade-offs. *Which would I choose here, and why?*
+3. **Code** it in `01` or `02` only if it still feels unclear. *Can I build it?*
 
-✔ Singleton  
-✔ Factory / Factory Method  
-✔ Builder  
-✔ Strategy  
-✔ Observer  
-✔ Chain of Responsibility  
-✔ Template Method  
-✔ Adapter  
-✔ Facade  
-✔ Proxy
+## Order of study
 
-# Real-Life importance — WHAT PROBLEM THEY SOLVE
+- [ ] Databases: indexes, transactions, isolation, locking, replication, sharding
+- [ ] APIs: idempotency, pagination, versioning, authentication
+- [ ] Java concurrency and JVM
+- [ ] Spring Boot internals
+- [ ] Caching and messaging
+- [ ] Resilience
+- [ ] Production skills: testing, observability, Docker, CI/CD, security
+- [ ] AI systems
 
-## 1: Singleton solves:
+## Diagrams
 
-- Too many connections
-- Memory waste
-- Repeated object creation  
-    → ensures ONE global object instance  
-    Used in:
-- Logger
-- Configuration loader
-- Cache instance
-- Database connector
+The [archify](https://github.com/tt-a1i/archify) skill draws diagrams as standalone HTML files. In Claude Code, ask for example:
 
-## 2: Factory solves:
+> Use archify to draw the payment flow and save it next to my design note.
 
-- Object creation complexity
-    
-- Need to switch implementations
-    
-- Avoid coupling
-    
+It lives in `.claude/skills/` and is not committed. To install it on another machine:
 
-Example:
-	
-	`NotificationFactory → create(“EMAIL”)`
-	
-	Returns `EmailNotificationService`  
-	Instead of:
-	
-	`new EmailNotificationService()`
-
-
-## 3. Strategy solves:
-
-- Algorithm switching based on condition
-    
-
-Example:
-
-`PaymentStrategy   → UpiPaymentStrategy   → DebitCardPaymentStrategy   → CreditCardPaymentStrategy`
-
-You can switch at runtime.
-
-## 4: Chain of Responsibility solves:
-
-- Sequential pipeline processing
-    
-- Example:  
-    Request → Validation → Logging → Authentication → Database → Response
-    
-
-This is literally how:
-
-✔ Spring Handler Interceptors  
-✔ Servlet Filters  
-✔ Spring Security Filter Chain
-
-work internally.
+```powershell
+npx -y skills@latest add https://archify.si --skill archify --skill archify-pr --agent claude-code --copy --yes
+```
