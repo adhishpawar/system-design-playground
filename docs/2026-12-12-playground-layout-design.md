@@ -13,3 +13,6 @@
 - Java source is unchanged. Folders were moved with `git mv`.
 
 **Non-goals:** fixing existing code, removing committed build output.
+
+## Update 2026-12-16
+LLD and HLD now sit together under `02-system-design/`, each with a dictionary and notes. This replaces `02-design-patterns`, `03-system-design` and `05-design-practice`; AI moved to `03-ai-system-design`.

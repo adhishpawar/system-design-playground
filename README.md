@@ -5,27 +5,17 @@ A place to learn system design and get good at **explaining and defending design
 | Folder | What you do there | Code? |
 |---|---|---|
 | [01-java](01-java/) | Concurrency, JVM, Spring internals | Yes |
-| [02-design-patterns](02-design-patterns/) | SOLID, design patterns, LLD problems, PayX | Yes |
-| [03-system-design](03-system-design/) | Learn concepts: databases, APIs, caching, messaging, resilience | No, notes |
-| [04-ai-system-design](04-ai-system-design/) | RAG, agents, LLM gateway, evaluation | Optional |
-| [05-design-practice](05-design-practice/) | Design real problems on paper and weigh trade-offs | No |
+| [02-system-design/lld](02-system-design/lld/) | Classes, SOLID, patterns, LLD problems | Yes |
+| [02-system-design/hld](02-system-design/hld/) | Services, data, scale; designs on paper | No |
+| [03-ai-system-design](03-ai-system-design/) | RAG, agents, LLM gateway, evaluation | Optional |
 
-## How one topic flows
+Start with [LLD vs HLD](02-system-design/).
 
-1. **Learn** it in `03` or `04`: a short note. *What is it, and why does it matter?*
-2. **Apply** it in `05`: a design with a diagram and trade-offs. *Which would I choose here, and why?*
-3. **Code** it in `01` or `02` only if it still feels unclear. *Can I build it?*
+## Revise, practise, maintain
 
-## Order of study
-
-- [ ] Databases: indexes, transactions, isolation, locking, replication, sharding
-- [ ] APIs: idempotency, pagination, versioning, authentication
-- [ ] Java concurrency and JVM
-- [ ] Spring Boot internals
-- [ ] Caching and messaging
-- [ ] Resilience
-- [ ] Production skills: testing, observability, Docker, CI/CD, security
-- [ ] AI systems
+- **Revise:** read the `dictionary.md` in `lld` or `hld`. Open a note only for a line you can't explain.
+- **Practise:** LLD in `lld/problems/` with code, HLD in `hld/practice/` on paper.
+- **Maintain:** each topic has one home. Add the note, its dictionary line and update the tracker.
 
 ## Diagrams
 

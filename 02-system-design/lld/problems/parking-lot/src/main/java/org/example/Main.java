@@ -5,6 +5,7 @@ import org.example.model.Vehicle;
 import org.example.repo.ParkingRepository;
 import org.example.service.ParkingLotService;
 import org.example.service.PricingService;
+import org.example.strategy.DailyPricing;
 import org.example.strategy.HourlyPricing;
 
 public class Main {
@@ -16,7 +17,7 @@ public class Main {
 
             PricingService pricingService =
                     new PricingService(
-                            new HourlyPricing());
+                            new DailyPricing());
 
             ParkingLotService service =
                     new ParkingLotService(
