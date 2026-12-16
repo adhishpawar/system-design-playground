@@ -5,6 +5,15 @@
 
 ---
 
+Revise with the [dictionary](dictionary.md). Notes: [good LLD](notes/good-lld.md) · [interview approach](notes/interview-approach.md) · [class diagrams](notes/class-diagrams.md).
+
+## 🔁 Revision log
+
+| Date | What I revised | Weak spots |
+|---|---|---|
+
+---
+
 ## 📋 Index of Topics
 
 ---
@@ -151,13 +160,13 @@
 ## 📁 Folder Structure
 
 ```
-02-design-patterns/
-├── README.md              ← This roadmap
-├── patterns-overview.md   ← What each pattern solves
-├── notes/                 ← SOLID, Strategy, Observer
-├── creational/            ← Singleton, Factory, Abstract Factory, Builder
-├── parking-lot/           ← SOLID Maven project
-└── payx/                  ← Banking system using many patterns
+lld/
+├── README.md       ← This roadmap
+├── dictionary.md   ← One line per concept
+├── notes/          ← Good LLD, SOLID, Strategy, Observer
+├── patterns/       ← creational, structural, behavioural
+├── problems/       ← parking-lot and future problems
+└── projects/       ← payx
 ```
 
 ---

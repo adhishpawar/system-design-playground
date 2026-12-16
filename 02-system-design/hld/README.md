@@ -1,6 +1,10 @@
-# System design concepts
+# HLD (High Level Design)
 
-One short note per topic, such as `databases-indexing.md`. No code needed.
+Revise with the [dictionary](dictionary.md). Notes go in [notes](notes/), on-paper designs in [practice](practice/).
+
+Start with the [system design overview](notes/00-system-design-overview.md).
+
+One short note per topic, in `notes/`, such as `databases-indexing.md`. No code needed.
 
 Each note answers: **What problem does it solve? How does it work? What does it cost? When would I not use it?**
 
