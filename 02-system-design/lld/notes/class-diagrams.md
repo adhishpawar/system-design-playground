@@ -85,3 +85,7 @@ classDiagram
 2. Follow the triangles to see the implementations.
 3. Follow the diamonds to see who holds what.
 4. Trace one action, such as `parkVehicle`, across the classes.
+
+## Practice
+
+See [food ordering](../problems/food-ordering/README.md) for the arrows used in one diagram, with the mistakes to avoid.
